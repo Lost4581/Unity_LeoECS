@@ -13,6 +13,7 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
+                },
                 {
                     "name": "Look",
                     "type": "Value",
